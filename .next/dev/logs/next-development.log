@@ -1,0 +1,37 @@
+[00:00:02.373] Server  LOG      ✓ Ready in 1641ms
+[00:00:07.284] Server  LOG      ○ Compiling / ...
+[00:00:19.189] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:19.448] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:19.448] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:19.448] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763591344817}
+[00:01:36.399] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/videos color: rgb(120, 120, 120) color: inherit {"dp":"/videos","o":"http://localhost:3000/videos","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763591421736}
+[00:02:37.496] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:02:37.496] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:02:55.716] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:02:55.716] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:03:06.356] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:03:06.356] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:03:25.328] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:03:25.328] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:04:46.532] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:04:46.532] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:04:56.047] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:04:56.047] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:05:05.728] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/canais color: rgb(120, 120, 120) color: inherit {"dp":"/canais","o":"http://localhost:3000/canais","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763591631093}
+[00:18:41.970] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/videos color: rgb(120, 120, 120) color: inherit {"dp":"/videos","o":"http://localhost:3000/videos","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763592447318}
+[00:18:44.450] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/comentarios color: rgb(120, 120, 120) color: inherit {"dp":"/comentarios","o":"http://localhost:3000/comentarios","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763592449819}
+[00:20:57.136] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763592582425}
+[00:20:57.889] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/videos color: rgb(120, 120, 120) color: inherit {"dp":"/videos","o":"http://localhost:3000/videos","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763592583235}
+[00:21:00.324] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/comentarios color: rgb(120, 120, 120) color: inherit {"dp":"/comentarios","o":"http://localhost:3000/comentarios","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763592585695}
+[00:28:53.790] Server  LOG      ✓ Compiled in 146ms
+[00:28:55.985] Server  LOG      ✓ Compiled in 827ms
+[00:28:56.946] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:28:58.764] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:28:58.764] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/comentarios","route":"/comentarios"}
+[00:28:58.764] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/comentarios color: rgb(120, 120, 120) color: inherit {"dp":"/comentarios","o":"http://localhost:3000/comentarios","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763593063455}
+[00:29:01.182] Browser WARN    Image with src "https://i.ytimg.com/vi/jbhmLEA9kK8/hqdefault.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:29:03.135] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/videos color: rgb(120, 120, 120) color: inherit {"dp":"/videos","o":"http://localhost:3000/videos","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763593068504}
+[00:29:56.093] Server  LOG      ✓ Compiled in 118ms
+[00:29:56.730] Browser ERROR   A component is changing an uncontrolled input to be controlled. This is likely caused by the value changing from undefined to a defined value, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[00:30:19.553] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/analises color: rgb(120, 120, 120) color: inherit {"dp":"/analises","o":"http://localhost:3000/analises","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763593144706}
